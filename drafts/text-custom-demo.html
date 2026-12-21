@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Text (Custom) Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <script src="/scripts/aem.js" type="module"></script>
+    <script src="/scripts/scripts.js" type="module"></script>
+    <link rel="stylesheet" href="/styles/styles.css"/>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div>
+        <h1>Text (Custom) block demo</h1>
+        <p>Every rich text feature, followed by each block option.</p>
+      </div>
+      <div>
+        <div class="text-custom">
+          <div>
+            <div>
+              <h2>All rich text features</h2>
+              <p><strong>Bold</strong>, <em>italic</em>, <u>underline</u>, <s>strike</s>, <code>inline code</code>, H<sub>2</sub>O and E = mc<sup>2</sup>. Special characters: © ® ™ € £ — “quotes” → ✓</p>
+              <h3>Heading 3</h3>
+              <h4>Heading 4</h4>
+              <h5>Heading 5</h5>
+              <h6>Heading 6</h6>
+              <ul>
+                <li>Bullet one</li>
+                <li>Bullet two with a <a href="/drafts/columns-demo">link inside the text</a></li>
+              </ul>
+              <ol>
+                <li>Step one</li>
+                <li>Step two</li>
+              </ol>
+              <blockquote>
+                <p>A blockquote. Good design is as little design as possible.</p>
+              </blockquote>
+              <pre><code>// code block
+const greeting = 'hello';</code></pre>
+              <table>
+                <thead>
+                  <tr><th>Plan</th><th>Price</th><th>Users</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Starter</td><td>€10</td><td>1</td></tr>
+                  <tr><td>Team</td><td>€40</td><td>10</td></tr>
+                </tbody>
+              </table>
+              <p><picture><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Team meeting" width="800" height="533"></picture></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="text-custom lead align-center">
+          <div><div><p>Lead copy, centered. Larger text that introduces a section.</p></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="text-custom highlight color-primary-dark">
+          <div><div><p><strong>Highlight box</strong> with dark blue text.</p></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="text-custom bg-dark align-justify indent-1">
+          <div><div><p>Dark background, justified and indented one level. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris with a <a href="/drafts/columns-demo">link</a>.</p></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="text-custom dir-rtl bg-light">
+          <div><div><p>مرحبا بكم في موقعنا. هذا نص من اليمين إلى اليسار.</p><ul><li>عنصر أول</li><li>عنصر ثان</li></ul></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="text-custom small muted indent-2 align-right">
+          <div><div><p>Small, muted, right aligned and indented two levels.</p></div></div>
+        </div>
+      </div>
+    </main>
+    <footer></footer>
+  </body>
+</html>

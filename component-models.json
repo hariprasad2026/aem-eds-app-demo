@@ -430,5 +430,169 @@
         "valueType": "string"
       }
     ]
+  },
+  {
+    "id": "text-custom",
+    "fields": [
+      {
+        "component": "richtext",
+        "name": "text",
+        "value": "",
+        "label": "Text",
+        "valueType": "string"
+      },
+      {
+        "component": "select",
+        "name": "classes_style",
+        "label": "Text style",
+        "value": "",
+        "options": [
+          {
+            "name": "Default",
+            "value": ""
+          },
+          {
+            "name": "Lead copy",
+            "value": "lead"
+          },
+          {
+            "name": "Muted text",
+            "value": "muted"
+          },
+          {
+            "name": "Highlight box",
+            "value": "highlight"
+          },
+          {
+            "name": "Small text",
+            "value": "small"
+          }
+        ]
+      },
+      {
+        "component": "select",
+        "name": "classes_color",
+        "label": "Text color",
+        "value": "",
+        "options": [
+          {
+            "name": "Default",
+            "value": ""
+          },
+          {
+            "name": "Brand blue",
+            "value": "color-primary"
+          },
+          {
+            "name": "Dark blue",
+            "value": "color-primary-dark"
+          },
+          {
+            "name": "Charcoal",
+            "value": "color-dark"
+          },
+          {
+            "name": "Muted grey",
+            "value": "color-muted"
+          },
+          {
+            "name": "White",
+            "value": "color-white"
+          }
+        ]
+      },
+      {
+        "component": "select",
+        "name": "classes_background",
+        "label": "Background",
+        "value": "",
+        "options": [
+          {
+            "name": "No background",
+            "value": ""
+          },
+          {
+            "name": "Light grey",
+            "value": "bg-light"
+          },
+          {
+            "name": "Soft blue",
+            "value": "bg-accent"
+          },
+          {
+            "name": "Dark",
+            "value": "bg-dark"
+          }
+        ]
+      },
+      {
+        "component": "select",
+        "name": "classes_align",
+        "label": "Alignment",
+        "value": "",
+        "options": [
+          {
+            "name": "Left",
+            "value": ""
+          },
+          {
+            "name": "Center",
+            "value": "align-center"
+          },
+          {
+            "name": "Right",
+            "value": "align-right"
+          },
+          {
+            "name": "Justify",
+            "value": "align-justify"
+          }
+        ]
+      },
+      {
+        "component": "select",
+        "name": "classes_direction",
+        "label": "Text direction",
+        "value": "",
+        "options": [
+          {
+            "name": "Same as page",
+            "value": ""
+          },
+          {
+            "name": "Left to right (LTR)",
+            "value": "dir-ltr"
+          },
+          {
+            "name": "Right to left (RTL)",
+            "value": "dir-rtl"
+          }
+        ]
+      },
+      {
+        "component": "select",
+        "name": "classes_indent",
+        "label": "Indent",
+        "value": "",
+        "options": [
+          {
+            "name": "No indent",
+            "value": ""
+          },
+          {
+            "name": "Indent 1 level",
+            "value": "indent-1"
+          },
+          {
+            "name": "Indent 2 levels",
+            "value": "indent-2"
+          },
+          {
+            "name": "Indent 3 levels",
+            "value": "indent-3"
+          }
+        ]
+      }
+    ]
   }
 ]

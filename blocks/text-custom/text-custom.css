@@ -1,0 +1,281 @@
+/* ====================
+  Text (Custom) block
+==================== */
+
+.text-custom {
+  box-sizing: border-box;
+}
+
+.text-custom .text-custom-body > :first-child {
+  margin-top: 0;
+}
+
+.text-custom .text-custom-body > :last-child {
+  margin-bottom: 0;
+}
+
+/* rich text elements */
+
+.text-custom ul,
+.text-custom ol {
+  padding-inline-start: 1.5em;
+}
+
+.text-custom li + li {
+  margin-top: 0.25em;
+}
+
+.text-custom u {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.text-custom s,
+.text-custom del {
+  text-decoration: line-through;
+}
+
+.text-custom sup,
+.text-custom sub {
+  position: relative;
+  font-size: 0.75em;
+  line-height: 0;
+  vertical-align: baseline;
+}
+
+.text-custom sup {
+  top: -0.5em;
+}
+
+.text-custom sub {
+  bottom: -0.25em;
+}
+
+.text-custom :not(pre) > code {
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background-color: var(--surface-subtle);
+  font-size: 0.9em;
+}
+
+.text-custom pre code {
+  font-size: inherit;
+}
+
+.text-custom blockquote {
+  margin-inline: 0;
+  padding: var(--spacing-s) var(--spacing-l);
+  border-inline-start: 4px solid var(--brand-primary);
+  background-color: var(--surface-subtle);
+  font-style: italic;
+}
+
+.text-custom blockquote > :first-child {
+  margin-top: 0;
+}
+
+.text-custom blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+.text-custom img {
+  max-width: 100%;
+  height: auto;
+}
+
+.text-custom hr {
+  margin: var(--spacing-l) 0;
+  border: 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.text-custom .text-custom-table {
+  margin: 0.8em 0;
+  overflow-x: auto;
+}
+
+.text-custom table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+}
+
+.text-custom th,
+.text-custom td {
+  padding: var(--spacing-xs) var(--spacing-s);
+  border: 1px solid var(--border-color);
+  text-align: start;
+  vertical-align: top;
+}
+
+.text-custom th {
+  background-color: var(--surface-subtle);
+  font-weight: 600;
+}
+
+/* text style */
+
+.text-custom.lead {
+  font-size: 1.15em;
+  line-height: 1.7;
+}
+
+.text-custom.muted {
+  color: var(--text-color-muted);
+}
+
+.text-custom.highlight {
+  padding: var(--spacing-m) var(--spacing-l);
+  border-inline-start: 4px solid var(--brand-primary);
+  border-radius: var(--radius-sm);
+  background-color: var(--brand-accent);
+}
+
+.text-custom.small {
+  font-size: 0.875em;
+}
+
+/* text color */
+
+.text-custom.color-primary {
+  color: var(--brand-primary);
+}
+
+.text-custom.color-primary-dark {
+  color: var(--brand-primary-dark);
+}
+
+.text-custom.color-dark {
+  color: var(--dark-color);
+}
+
+.text-custom.color-muted {
+  color: var(--text-color-muted);
+}
+
+.text-custom.color-white {
+  color: #fff;
+}
+
+/* background */
+
+.text-custom.bg-light,
+.text-custom.bg-accent,
+.text-custom.bg-dark {
+  padding: var(--spacing-l);
+  border-radius: var(--radius-md);
+}
+
+.text-custom.bg-light {
+  background-color: var(--background-color-alt);
+}
+
+.text-custom.bg-accent {
+  background-color: var(--brand-accent);
+}
+
+.text-custom.bg-dark {
+  background-color: var(--brand-secondary);
+  color: #fff;
+}
+
+.text-custom.bg-dark a:any-link:not(.button) {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.text-custom.bg-dark :not(pre) > code,
+.text-custom.bg-dark blockquote,
+.text-custom.bg-dark th {
+  background-color: rgb(255 255 255 / 10%);
+}
+
+.text-custom.bg-dark pre {
+  background-color: rgb(255 255 255 / 10%);
+  color: inherit;
+}
+
+/* alignment */
+
+.text-custom.align-center {
+  text-align: center;
+}
+
+.text-custom.align-right {
+  text-align: end;
+}
+
+.text-custom.align-justify {
+  text-align: justify;
+  hyphens: auto;
+}
+
+.text-custom.align-center ul,
+.text-custom.align-center ol,
+.text-custom.align-right ul,
+.text-custom.align-right ol {
+  list-style-position: inside;
+  padding-inline-start: 0;
+}
+
+/* direction */
+
+.text-custom.dir-ltr {
+  direction: ltr;
+}
+
+.text-custom.dir-rtl {
+  direction: rtl;
+}
+
+/* indent */
+
+.text-custom.indent-1 {
+  padding-inline-start: 1em;
+}
+
+.text-custom.indent-2 {
+  padding-inline-start: 2em;
+}
+
+.text-custom.indent-3 {
+  padding-inline-start: 3em;
+}
+
+.text-custom.indent-1:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
+  padding-inline-start: calc(var(--spacing-l) + 1em);
+}
+
+.text-custom.indent-2:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
+  padding-inline-start: calc(var(--spacing-l) + 2em);
+}
+
+.text-custom.indent-3:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
+  padding-inline-start: calc(var(--spacing-l) + 3em);
+}
+
+@media (width >= 900px) {
+  .text-custom.indent-1 {
+    padding-inline-start: 2em;
+  }
+
+  .text-custom.indent-2 {
+    padding-inline-start: 4em;
+  }
+
+  .text-custom.indent-3 {
+    padding-inline-start: 6em;
+  }
+
+  .text-custom.indent-1:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
+    padding-inline-start: calc(var(--spacing-l) + 2em);
+  }
+
+  .text-custom.indent-2:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
+    padding-inline-start: calc(var(--spacing-l) + 4em);
+  }
+
+  .text-custom.indent-3:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
+    padding-inline-start: calc(var(--spacing-l) + 6em);
+  }
+}

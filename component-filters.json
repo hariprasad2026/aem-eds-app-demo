@@ -136,8 +136,6 @@
         }
       }
     },
-    "components": [
-      "richtext"
-    ]
+    "components": []
   }
 ]

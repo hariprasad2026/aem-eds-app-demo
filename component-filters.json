@@ -9,6 +9,7 @@
     "id": "section",
     "components": [
       "text",
+      "custom-text",
       "image",
       "button",
       "title",

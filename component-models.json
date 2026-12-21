@@ -396,6 +396,86 @@
     ]
   },
   {
+    "id": "custom-text",
+    "fields": [
+      {
+        "component": "richtext",
+        "name": "text",
+        "value": "",
+        "label": "Text",
+        "valueType": "string"
+      },
+      {
+        "component": "select",
+        "name": "classes",
+        "label": "Text variation",
+        "value": "default",
+        "options": [
+          {
+            "name": "Default",
+            "value": "default"
+          },
+          {
+            "name": "Lead copy",
+            "value": "lead"
+          },
+          {
+            "name": "Muted text",
+            "value": "muted"
+          },
+          {
+            "name": "Highlight",
+            "value": "highlight"
+          },
+          {
+            "name": "Small text",
+            "value": "small"
+          }
+        ]
+      },
+      {
+        "component": "select",
+        "name": "classes_background",
+        "label": "Background",
+        "value": "no-background",
+        "options": [
+          {
+            "name": "No background",
+            "value": "no-background"
+          },
+          {
+            "name": "Light background",
+            "value": "background-light"
+          },
+          {
+            "name": "Accent background",
+            "value": "background-accent"
+          }
+        ]
+      },
+      {
+        "component": "select",
+        "name": "classes_alignment",
+        "label": "Alignment",
+        "value": "align-left",
+        "options": [
+          {
+            "name": "Left",
+            "value": "align-left"
+          },
+          {
+            "name": "Center",
+            "value": "align-center"
+          },
+          {
+            "name": "Right",
+            "value": "align-right"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "fragment",
     "fields": [
       {

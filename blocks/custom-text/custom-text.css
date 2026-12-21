@@ -1,0 +1,67 @@
+/* Custom Text – proxy for the default Text component */
+.custom-text-wrapper.custom-text-empty {
+  display: none;
+}
+
+.custom-text .custom-text-body > :first-child {
+  margin-top: 0;
+}
+
+.custom-text .custom-text-body > :last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- Text variation ---------- */
+.custom-text.lead {
+  font-size: 1.15em;
+  line-height: 1.7;
+}
+
+.custom-text.muted {
+  color: var(--text-color-muted);
+}
+
+.custom-text.highlight {
+  padding: 12px 16px;
+  border-left: 4px solid var(--link-color);
+  border-radius: 8px;
+  background-color: var(--light-color);
+}
+
+.custom-text.small {
+  font-size: 0.9em;
+}
+
+/* ---------- Background ---------- */
+.custom-text.background-light,
+.custom-text.background-accent {
+  padding: var(--spacing-l);
+  border-radius: var(--radius-md);
+}
+
+.custom-text.background-light {
+  background-color: var(--light-color);
+}
+
+.custom-text.background-accent {
+  background-color: rgb(59 99 251 / 8%);
+}
+
+/* ---------- Alignment ---------- */
+.custom-text.align-left {
+  text-align: left;
+}
+
+.custom-text.align-center {
+  text-align: center;
+}
+
+.custom-text.align-right {
+  text-align: right;
+}
+
+@media (width >= 900px) {
+  .custom-text.lead {
+    font-size: 1.25em;
+  }
+}

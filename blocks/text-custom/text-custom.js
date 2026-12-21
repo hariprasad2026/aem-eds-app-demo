@@ -6,6 +6,34 @@ const DIRECTIONS = {
 // rich text editor toolbar defined in _text-custom.json (filters)
 const RTE_FILTER = 'text-custom-rte';
 
+// Edge Delivery drops inline colour styles on publish, but keeps links. Authors
+// colour selected text by linking it to "#color-<name>" or "#color-<hex>".
+const COLOR_LINK = /^#color-([a-z0-9-]+)$/i;
+const NAMED_COLORS = ['blue', 'dark-blue', 'charcoal', 'grey', 'white', 'red', 'green'];
+const HEX_COLOR = /^([0-9a-f]{3}|[0-9a-f]{6})$/i;
+
+/**
+ * Turns "#color-…" links into coloured spans.
+ * @param {Element} block The block element
+ */
+function decorateTextColors(block) {
+  block.querySelectorAll('a[href^="#color-"]').forEach((a) => {
+    const [, value] = a.getAttribute('href').match(COLOR_LINK) || [];
+    const name = value && value.toLowerCase();
+    const span = document.createElement('span');
+    if (NAMED_COLORS.includes(name)) {
+      span.className = `text-color text-color-${name}`;
+    } else if (name && HEX_COLOR.test(name)) {
+      span.className = 'text-color';
+      span.style.color = `#${name}`;
+    } else {
+      return; // unknown colour: leave the link as authored so it is noticed
+    }
+    span.append(...a.childNodes);
+    a.replaceWith(span);
+  });
+}
+
 /**
  * Points the Universal Editor rich text editor of the "text" field at this
  * block's toolbar configuration. Only has an effect in the editor, where the
@@ -52,6 +80,7 @@ export default function decorate(block) {
     if (block.classList.contains(className)) block.dir = dir;
   });
 
+  decorateTextColors(block);
   wrapTables(block);
   setRichtextFilter(block);
 }

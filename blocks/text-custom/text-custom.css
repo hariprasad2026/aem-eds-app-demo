@@ -113,6 +113,36 @@
   font-weight: 600;
 }
 
+/* colour for selected text, authored as a link to "#color-<name>" */
+
+.text-custom .text-color-blue {
+  color: var(--brand-primary);
+}
+
+.text-custom .text-color-dark-blue {
+  color: var(--brand-primary-dark);
+}
+
+.text-custom .text-color-charcoal {
+  color: var(--dark-color);
+}
+
+.text-custom .text-color-grey {
+  color: var(--text-color-muted);
+}
+
+.text-custom .text-color-white {
+  color: #fff;
+}
+
+.text-custom .text-color-red {
+  color: #c62828;
+}
+
+.text-custom .text-color-green {
+  color: #2e7d32;
+}
+
 /* text style */
 
 .text-custom.lead {

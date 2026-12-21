@@ -76,6 +76,8 @@ function buildAutoBlocks() {
  */
 export function decorateButtons(main) {
   main.querySelectorAll('p a[href]').forEach((a) => {
+    // "#color-…" links mark coloured text (see blocks/text-custom), not buttons
+    if (a.getAttribute('href').startsWith('#color-')) return;
     a.title = a.title || a.textContent;
     const p = a.closest('p');
     const text = a.textContent.trim();

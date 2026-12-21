@@ -476,7 +476,7 @@
       {
         "component": "select",
         "name": "classes_color",
-        "label": "Text color",
+        "label": "Text color (whole block)",
         "value": "",
         "options": [
           {
@@ -503,7 +503,8 @@
             "name": "White",
             "value": "color-white"
           }
-        ]
+        ],
+        "description": "To colour only part of the text, select it and add a link to #color-blue, #color-dark-blue, #color-charcoal, #color-grey, #color-white, #color-red, #color-green or a hex code such as #color-ff6600."
       },
       {
         "component": "select",

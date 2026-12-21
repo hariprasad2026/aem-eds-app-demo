@@ -60,6 +60,53 @@
   text-align: right;
 }
 
+/* ---------- Typography styles applied from the rich text editor ---------- */
+.custom-text .rte-lead {
+  font-size: 1.15em;
+  line-height: 1.7;
+}
+
+.custom-text .rte-muted {
+  color: var(--text-color-muted);
+}
+
+.custom-text .rte-small {
+  font-size: 0.9em;
+}
+
+.custom-text .rte-highlight {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background-color: var(--light-color);
+}
+
+.custom-text .rte-eyebrow {
+  display: inline-block;
+  color: var(--link-color);
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.custom-text blockquote {
+  margin: var(--spacing-m) 0;
+  padding-left: var(--spacing-m);
+  border-left: 4px solid var(--border-color);
+}
+
+.custom-text table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.custom-text th,
+.custom-text td {
+  padding: var(--spacing-xs) var(--spacing-s);
+  border: 1px solid var(--border-color);
+  text-align: inherit;
+}
+
 @media (width >= 900px) {
   .custom-text.lead {
     font-size: 1.25em;

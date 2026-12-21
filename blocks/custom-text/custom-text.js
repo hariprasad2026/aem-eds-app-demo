@@ -1,3 +1,5 @@
+const RTE_FILTER = 'custom-text-rte';
+
 /**
  * Custom Text block – a proxy for the out-of-the-box Text component.
  *
@@ -13,6 +15,12 @@
  * @param {Element} block The block element
  */
 export default function decorate(block) {
+  // Universal Editor: give the rich text field the full RTE toolbar defined in
+  // the "custom-text-rte" filter (blocks/custom-text/_custom-text.json)
+  block.querySelectorAll('[data-aue-type="richtext"]').forEach((field) => {
+    field.dataset.aueFilter = RTE_FILTER;
+  });
+
   const rows = [...block.children];
 
   rows.forEach((row) => {

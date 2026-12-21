@@ -101,5 +101,48 @@
       ]
     }
   ],
-  "filters": []
+  "filters": [
+    {
+      "id": "custom-text-rte",
+      "rte": {
+        "toolbar": {
+          "format": ["bold", "italic", "underline", "strike", "code_inline", "text_color"],
+          "advanced": ["classes"],
+          "blocks": ["paragraph", "h1", "h2", "h3", "h4", "h5", "h6", "code_block", "blockquote"],
+          "alignment": ["left", "center", "right", "justify"],
+          "direction": ["ltr", "rtl"],
+          "list": ["bullet_list", "ordered_list"],
+          "indentation": ["indent", "outdent"],
+          "insert": ["link", "unlink", "image", "table", "special_characters"],
+          "sr_script": ["superscript", "subscript"],
+          "editor": ["removeformat", "clean_unsupported_tags", "paste_text", "find_and_replace"],
+          "sections": [
+            "format",
+            "advanced",
+            "blocks",
+            "alignment",
+            "direction",
+            "list",
+            "indentation",
+            "insert",
+            "sr_script",
+            "editor"
+          ]
+        },
+        "actions": {
+          "classes": {
+            "label": "Typography style",
+            "options": [
+              { "value": "rte-lead", "label": "Lead copy" },
+              { "value": "rte-muted", "label": "Muted text" },
+              { "value": "rte-small", "label": "Small text" },
+              { "value": "rte-highlight", "label": "Highlight" },
+              { "value": "rte-eyebrow", "label": "Eyebrow" }
+            ]
+          }
+        }
+      },
+      "components": ["richtext"]
+    }
+  ]
 }

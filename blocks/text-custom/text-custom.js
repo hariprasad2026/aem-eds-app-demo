@@ -45,6 +45,19 @@ function setRichtextFilter(block) {
   });
 }
 
+const TEXT_ELEMENTS = 'p, h1, h2, h3, h4, h5, h6, li, blockquote, pre, td, th';
+
+/**
+ * Lets the browser pick the reading direction of each paragraph from its text
+ * (Arabic, Hebrew, … read right to left), unless the author set one.
+ * @param {Element} block The block element
+ */
+function decorateDirection(block) {
+  block.querySelectorAll(TEXT_ELEMENTS).forEach((el) => {
+    if (!el.hasAttribute('dir') && !el.closest('[dir]:not(html)')) el.dir = 'auto';
+  });
+}
+
 /**
  * Wraps tables so wide ones scroll horizontally instead of breaking the layout.
  * @param {Element} block The block element
@@ -70,6 +83,7 @@ export default function decorate(block) {
   if (body) body.classList.add('text-custom-body');
 
   decorateTextColors(block);
+  decorateDirection(block);
   wrapTables(block);
   setRichtextFilter(block);
 }

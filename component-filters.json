@@ -131,9 +131,6 @@
         "link": {
           "hideTarget": true
         },
-        "image": {
-          "wrapInPicture": true
-        },
         "table": {
           "wrapInParagraphs": false
         }

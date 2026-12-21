@@ -173,28 +173,6 @@
   font-style: italic;
 }
 
-/* text color */
-
-.text-custom.color-primary {
-  color: var(--brand-primary);
-}
-
-.text-custom.color-primary-dark {
-  color: var(--brand-primary-dark);
-}
-
-.text-custom.color-dark {
-  color: var(--dark-color);
-}
-
-.text-custom.color-muted {
-  color: var(--text-color-muted);
-}
-
-.text-custom.color-white {
-  color: #fff;
-}
-
 /* background */
 
 .text-custom.bg-light,
@@ -231,89 +209,4 @@
 .text-custom.bg-dark pre {
   background-color: rgb(255 255 255 / 10%);
   color: inherit;
-}
-
-/* alignment */
-
-.text-custom.align-center {
-  text-align: center;
-}
-
-.text-custom.align-right {
-  text-align: end;
-}
-
-.text-custom.align-justify {
-  text-align: justify;
-  hyphens: auto;
-}
-
-.text-custom.align-center ul,
-.text-custom.align-center ol,
-.text-custom.align-right ul,
-.text-custom.align-right ol {
-  list-style-position: inside;
-  padding-inline-start: 0;
-}
-
-/* direction */
-
-.text-custom.dir-ltr {
-  direction: ltr;
-}
-
-.text-custom.dir-rtl {
-  direction: rtl;
-}
-
-/* indent */
-
-.text-custom.indent-1 {
-  padding-inline-start: 1em;
-}
-
-.text-custom.indent-2 {
-  padding-inline-start: 2em;
-}
-
-.text-custom.indent-3 {
-  padding-inline-start: 3em;
-}
-
-.text-custom.indent-1:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
-  padding-inline-start: calc(var(--spacing-l) + 1em);
-}
-
-.text-custom.indent-2:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
-  padding-inline-start: calc(var(--spacing-l) + 2em);
-}
-
-.text-custom.indent-3:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
-  padding-inline-start: calc(var(--spacing-l) + 3em);
-}
-
-@media (width >= 900px) {
-  .text-custom.indent-1 {
-    padding-inline-start: 2em;
-  }
-
-  .text-custom.indent-2 {
-    padding-inline-start: 4em;
-  }
-
-  .text-custom.indent-3 {
-    padding-inline-start: 6em;
-  }
-
-  .text-custom.indent-1:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
-    padding-inline-start: calc(var(--spacing-l) + 2em);
-  }
-
-  .text-custom.indent-2:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
-    padding-inline-start: calc(var(--spacing-l) + 4em);
-  }
-
-  .text-custom.indent-3:is(.bg-light, .bg-accent, .bg-dark, .highlight) {
-    padding-inline-start: calc(var(--spacing-l) + 6em);
-  }
 }

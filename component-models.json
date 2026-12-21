@@ -475,39 +475,6 @@
       },
       {
         "component": "select",
-        "name": "classes_color",
-        "label": "Text color (whole block)",
-        "value": "",
-        "options": [
-          {
-            "name": "Default",
-            "value": ""
-          },
-          {
-            "name": "Brand blue",
-            "value": "color-primary"
-          },
-          {
-            "name": "Dark blue",
-            "value": "color-primary-dark"
-          },
-          {
-            "name": "Charcoal",
-            "value": "color-dark"
-          },
-          {
-            "name": "Muted grey",
-            "value": "color-muted"
-          },
-          {
-            "name": "White",
-            "value": "color-white"
-          }
-        ],
-        "description": "To colour only part of the text, select it and add a link to #color-blue, #color-dark-blue, #color-charcoal, #color-grey, #color-white, #color-red, #color-green or a hex code such as #color-ff6600."
-      },
-      {
-        "component": "select",
         "name": "classes_background",
         "label": "Background",
         "value": "",
@@ -527,74 +494,6 @@
           {
             "name": "Dark",
             "value": "bg-dark"
-          }
-        ]
-      },
-      {
-        "component": "select",
-        "name": "classes_align",
-        "label": "Alignment",
-        "value": "",
-        "options": [
-          {
-            "name": "Left",
-            "value": ""
-          },
-          {
-            "name": "Center",
-            "value": "align-center"
-          },
-          {
-            "name": "Right",
-            "value": "align-right"
-          },
-          {
-            "name": "Justify",
-            "value": "align-justify"
-          }
-        ]
-      },
-      {
-        "component": "select",
-        "name": "classes_direction",
-        "label": "Text direction",
-        "value": "",
-        "options": [
-          {
-            "name": "Same as page",
-            "value": ""
-          },
-          {
-            "name": "Left to right (LTR)",
-            "value": "dir-ltr"
-          },
-          {
-            "name": "Right to left (RTL)",
-            "value": "dir-rtl"
-          }
-        ]
-      },
-      {
-        "component": "select",
-        "name": "classes_indent",
-        "label": "Indent",
-        "value": "",
-        "options": [
-          {
-            "name": "No indent",
-            "value": ""
-          },
-          {
-            "name": "Indent 1 level",
-            "value": "indent-1"
-          },
-          {
-            "name": "Indent 2 levels",
-            "value": "indent-2"
-          },
-          {
-            "name": "Indent 3 levels",
-            "value": "indent-3"
           }
         ]
       }

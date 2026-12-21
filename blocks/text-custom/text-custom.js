@@ -1,8 +1,3 @@
-const DIRECTIONS = {
-  'dir-ltr': 'ltr',
-  'dir-rtl': 'rtl',
-};
-
 // rich text editor toolbar defined in _text-custom.json (filters)
 const RTE_FILTER = 'text-custom-rte';
 
@@ -73,12 +68,6 @@ export default function decorate(block) {
   // structure intact so Universal Editor instrumentation keeps working
   const body = block.querySelector(':scope > div > div');
   if (body) body.classList.add('text-custom-body');
-
-  // text direction must be an attribute (not only CSS) so screen readers
-  // and bidi text handling pick it up
-  Object.entries(DIRECTIONS).forEach(([className, dir]) => {
-    if (block.classList.contains(className)) block.dir = dir;
-  });
 
   decorateTextColors(block);
   wrapTables(block);

@@ -97,8 +97,7 @@
             "italic",
             "underline",
             "strike",
-            "code_inline",
-            "text_color"
+            "code_inline"
           ],
           "blocks": [
             "paragraph",
@@ -137,6 +136,7 @@
           ],
           "sections": [
             "format",
+            "advanced",
             "blocks",
             "alignment",
             "direction",
@@ -155,6 +155,9 @@
           "direction": [
             "ltr",
             "rtl"
+          ],
+          "advanced": [
+            "classes"
           ]
         },
         "actions": {
@@ -181,6 +184,39 @@
           },
           "table": {
             "wrapInParagraphs": false
+          },
+          "classes": {
+            "label": "Text colour",
+            "options": [
+              {
+                "value": "text-color-blue",
+                "label": "Blue"
+              },
+              {
+                "value": "text-color-dark-blue",
+                "label": "Dark blue"
+              },
+              {
+                "value": "text-color-charcoal",
+                "label": "Charcoal"
+              },
+              {
+                "value": "text-color-grey",
+                "label": "Grey"
+              },
+              {
+                "value": "text-color-white",
+                "label": "White"
+              },
+              {
+                "value": "text-color-red",
+                "label": "Red"
+              },
+              {
+                "value": "text-color-green",
+                "label": "Green"
+              }
+            ]
           }
         }
       },

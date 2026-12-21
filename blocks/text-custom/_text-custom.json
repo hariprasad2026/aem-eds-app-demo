@@ -83,6 +83,74 @@
               "value": "bg-dark"
             }
           ]
+        },
+        {
+          "component": "select",
+          "name": "classes_align",
+          "label": "Alignment (whole block)",
+          "value": "",
+          "options": [
+            {
+              "name": "Left",
+              "value": ""
+            },
+            {
+              "name": "Center",
+              "value": "align-center"
+            },
+            {
+              "name": "Right",
+              "value": "align-right"
+            },
+            {
+              "name": "Justify",
+              "value": "align-justify"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "classes_direction",
+          "label": "Text direction (whole block)",
+          "value": "",
+          "options": [
+            {
+              "name": "Same as page",
+              "value": ""
+            },
+            {
+              "name": "Left to right (LTR)",
+              "value": "dir-ltr"
+            },
+            {
+              "name": "Right to left (RTL)",
+              "value": "dir-rtl"
+            }
+          ]
+        },
+        {
+          "component": "select",
+          "name": "classes_indent",
+          "label": "Indent (whole block)",
+          "value": "",
+          "options": [
+            {
+              "name": "No indent",
+              "value": ""
+            },
+            {
+              "name": "Indent 1 level",
+              "value": "indent-1"
+            },
+            {
+              "name": "Indent 2 levels",
+              "value": "indent-2"
+            },
+            {
+              "name": "Indent 3 levels",
+              "value": "indent-3"
+            }
+          ]
         }
       ]
     }

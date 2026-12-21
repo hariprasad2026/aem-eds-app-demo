@@ -1,3 +1,9 @@
+// block options (side panel) that set the reading direction of the whole block
+const DIRECTIONS = {
+  'dir-ltr': 'ltr',
+  'dir-rtl': 'rtl',
+};
+
 // rich text editor toolbar defined in _text-custom.json (filters)
 const RTE_FILTER = 'text-custom-rte';
 
@@ -81,6 +87,11 @@ export default function decorate(block) {
   // structure intact so Universal Editor instrumentation keeps working
   const body = block.querySelector(':scope > div > div');
   if (body) body.classList.add('text-custom-body');
+
+  // direction must be an attribute (not only CSS) for screen readers
+  Object.entries(DIRECTIONS).forEach(([className, dir]) => {
+    if (block.classList.contains(className)) block.dir = dir;
+  });
 
   decorateTextColors(block);
   decorateDirection(block);

@@ -18,8 +18,11 @@ const HEX_COLOR = /^([0-9a-f]{3}|[0-9a-f]{6})$/i;
  * @param {Element} block The block element
  */
 function decorateTextColors(block) {
-  block.querySelectorAll('a[href^="#color-"]').forEach((a) => {
-    const [, value] = a.getAttribute('href').match(COLOR_LINK) || [];
+  // match on the #fragment only: AEM may save the link with the page path
+  // in front of it (e.g. /content/site/page.html#color-red)
+  block.querySelectorAll('a[href*="#color-"]').forEach((a) => {
+    const href = a.getAttribute('href');
+    const [, value] = href.slice(href.indexOf('#')).match(COLOR_LINK) || [];
     const name = value && value.toLowerCase();
     const span = document.createElement('span');
     if (NAMED_COLORS.includes(name)) {

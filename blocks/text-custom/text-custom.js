@@ -3,6 +3,25 @@ const DIRECTIONS = {
   'dir-rtl': 'rtl',
 };
 
+// rich text editor toolbar defined in _text-custom.json (filters)
+const RTE_FILTER = 'text-custom-rte';
+
+/**
+ * Points the Universal Editor rich text editor of the "text" field at this
+ * block's toolbar configuration. Only has an effect in the editor, where the
+ * instrumentation attributes are present.
+ * @param {Element} block The block element
+ */
+function setRichtextFilter(block) {
+  block.querySelectorAll('[data-aue-prop="text"]').forEach((el) => {
+    el.dataset.aueFilter = RTE_FILTER;
+  });
+  // not yet grouped by editor-support-rte.js; carried over to data-aue-filter
+  block.querySelectorAll('[data-richtext-prop="text"]').forEach((el) => {
+    el.dataset.richtextFilter = RTE_FILTER;
+  });
+}
+
 /**
  * Wraps tables so wide ones scroll horizontally instead of breaking the layout.
  * @param {Element} block The block element
@@ -34,4 +53,5 @@ export default function decorate(block) {
   });
 
   wrapTables(block);
+  setRichtextFilter(block);
 }

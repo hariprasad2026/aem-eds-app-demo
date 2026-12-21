@@ -135,6 +135,14 @@
   font-size: 0.875em;
 }
 
+.text-custom.quote {
+  padding: var(--spacing-s) var(--spacing-l);
+  border-inline-start: 4px solid var(--brand-primary);
+  background-color: var(--surface-subtle);
+  font-size: 1.1em;
+  font-style: italic;
+}
+
 /* text color */
 
 .text-custom.color-primary {

@@ -464,6 +464,10 @@
             "value": "highlight"
           },
           {
+            "name": "Quote",
+            "value": "quote"
+          },
+          {
             "name": "Small text",
             "value": "small"
           }

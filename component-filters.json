@@ -39,5 +39,95 @@
       "button",
       "title"
     ]
+  },
+  {
+    "id": "text-custom-rte",
+    "rte": {
+      "toolbar": {
+        "format": [
+          "bold",
+          "italic",
+          "underline",
+          "strike",
+          "code_inline"
+        ],
+        "blocks": [
+          "paragraph",
+          "h1",
+          "h2",
+          "h3",
+          "h4",
+          "h5",
+          "h6",
+          "code_block",
+          "blockquote"
+        ],
+        "list": [
+          "bullet_list",
+          "ordered_list"
+        ],
+        "indentation": [
+          "indent",
+          "outdent"
+        ],
+        "insert": [
+          "link",
+          "unlink",
+          "image",
+          "table",
+          "special_characters"
+        ],
+        "sr_script": [
+          "superscript",
+          "subscript"
+        ],
+        "editor": [
+          "removeformat",
+          "clean_unsupported_tags",
+          "paste_text"
+        ],
+        "sections": [
+          "format",
+          "blocks",
+          "list",
+          "indentation",
+          "insert",
+          "sr_script",
+          "editor"
+        ]
+      },
+      "actions": {
+        "bold": {
+          "tag": "strong"
+        },
+        "italic": {
+          "tag": "em"
+        },
+        "strike": {
+          "tag": "del"
+        },
+        "bullet_list": {
+          "wrapInParagraphs": false
+        },
+        "ordered_list": {
+          "wrapInParagraphs": false
+        },
+        "indentation": {
+          "scope": "lists"
+        },
+        "link": {
+          "hideTarget": true
+        },
+        "image": {
+          "wrapInPicture": true
+        },
+        "table": {
+          "wrapInParagraphs": false
+        }
+      }
+    },
+    "components": [
+      "richtext"
+    ]
   }
 ]

@@ -49,7 +49,8 @@
           "italic",
           "underline",
           "strike",
-          "code_inline"
+          "code_inline",
+          "text_color"
         ],
         "blocks": [
           "paragraph",
@@ -138,7 +139,7 @@
           "wrapInParagraphs": false
         },
         "classes": {
-          "label": "Text colour",
+          "label": "Brand colour",
           "options": [
             {
               "value": "text-color-blue",
@@ -169,6 +170,17 @@
               "label": "Green"
             }
           ]
+        },
+        "text_color": {
+          "hideInline": false,
+          "label": "Text color"
+        },
+        "special_characters": {
+          "hideInline": false,
+          "label": "Special characters"
+        },
+        "paste_text": {
+          "hideInline": false
         }
       }
     },
